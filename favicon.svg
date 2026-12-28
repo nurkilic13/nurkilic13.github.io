@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="nkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5ef2e0"/>
+      <stop offset="50%" stop-color="#b18cff"/>
+      <stop offset="100%" stop-color="#ff7ac8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="#09081d"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="none" stroke="url(#nkGrad)" stroke-width="4"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="url(#nkGrad)" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="-2">NK</text>
+</svg>
